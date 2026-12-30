@@ -1,0 +1,28 @@
+pkgname="phaenna"
+pkgdesc="Phaenna is a fast, lightweight YouTube and YouTube Music app that runs right inside your terminal—with crisp thumbnails, sharper video quality, automatic ad & sponsor skipping, built-in Karaoke mode, and a fraction of the memory a web browser uses."
+pkgver="2.5.2"
+pkgrel="1"
+
+url="https://github.com/abdullah-binmadhi/Phaenna"
+license=("custome:none")
+arch=("x86_64")
+
+depends=(
+	"mpv"
+	"yt-dlp"
+	"deno"
+	"ffmpeg"
+)
+
+optdepends=(
+	"kiity: fallback GPU terminal, could be others"
+	"chromium: only if no Chromium-family browser is present for Google Sign-In"
+)
+
+source=("https://github.com/abdullah-binmadhi/Phaenna/releases/download/v$pkgver-rolling/phaenna-linux-x86_64")
+sha256sums=("SKIP")
+
+_pkgname="$pkgname-linux-$arch"
+package() {
+	install -Dm 755 $srcdir/$_pkgname $pkgdir/usr/bin/$pkgname
+}

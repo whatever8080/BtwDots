@@ -1,10 +1,9 @@
 binds {
     // #"Application"
-    Mod+T hotkey-overlay-title="terminal" { spawn "kitty"; }
-    Mod+W hotkey-overlay-title="skwd-wall-v2" { spawn-sh "skwd-wall-v2"; }
     Mod+B hotkey-overlay-title="browser" { spawn "google-chrome-stable"; }
-    Mod+N hotkey-overlay-title="nectarlink" { spawn "nectarlink-desktop"; }
-    Mod+S hotkey-overlay-title="steam" { spawn "steam"; }
+    Mod+T hotkey-overlay-title="terminal" { spawn "kitty"; }
+    Mod+V hotkey-overlay-title="video editor" { spawn "concat"; }
+    Mod+W hotkey-overlay-title="wallpaper engine" { spawn "vitrail"; }
   
     // #"Focus around"
     Mod+H { focus-column-left; }

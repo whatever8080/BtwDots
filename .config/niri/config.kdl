@@ -73,7 +73,6 @@ environment {
   XMODIFIERS "@im=fcitx"
   QT_QPA_PLATFORMTHEME "qt6ct"
 }
-spawn-at-startup "skwd-walld"
 hotkey-overlay {
     skip-at-startup
 }
